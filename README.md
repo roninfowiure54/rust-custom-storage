@@ -1,0 +1,6 @@
+# rust-custom-storage - Shared Open Source Project - Write-Ahead Logging DB
+Compact key-value storage engine appending transactions to a write-ahead log file.
+Run: `cargo run`
+
+---
+*Released under the MIT License by Sassywow.*
